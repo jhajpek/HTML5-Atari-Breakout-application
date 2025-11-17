@@ -1,0 +1,11 @@
+body {
+	background-color: gray;
+	margin: 50px 0px 50px 0px;
+	display: flex;
+	justify-content: center;
+}
+
+#game-container {
+	background-color: black;
+	border: 5px solid white;
+}
